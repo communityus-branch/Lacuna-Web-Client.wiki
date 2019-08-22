@@ -1,4 +1,5 @@
 How to create a building like a Shipyard:
+https://github.com/communityus-branch/Lacuna-Web-Client/wiki/Shipyard-Files
 
 ```
 
