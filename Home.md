@@ -16,3 +16,12 @@ i.e.
 app/js/components/window/shipyard.jsx
 
 [shipyard.jsx](https://github.com/communityus-private/ka-web/blob/b776a36c8c99d9d3bd1fda5007decbf73308b0a0/app/js/components/window/shipyard.jsx)
+
+
+`So we got:`
+`shipyard.jsx`
+`shipyard.js`
+`dao`
+`dao/shipyard`
+`boosts`
+`buildQueue`
