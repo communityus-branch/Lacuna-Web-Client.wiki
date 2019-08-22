@@ -1,12 +1,10 @@
 list
 
+```
 app/js-yui/mapPlanet.js
-app/js/
-dao.js
-/dao/
-shipyard.js
-components/
-window/
+app/js/dao.js
+app/js/dao/shipyard.js
+components/window/
 shipyard.jsx
 genericBuilding.jsx
 /building/
@@ -18,11 +16,11 @@ buildFleet.jsx
 buildFleetItem.jsx
 resourceAttribute.jsx
 resourceLine.jsx
-app/js/actions/
+/app/js/actions/
 rpc/shipyard.js
-app/js/stores/
+/app/js/stores/
 rpc/empire/boosts.js
 rpc/shipyard/buildQueue.js
-
+```
 
 https://github.com/communityus-private/ka-web/wiki/subpage
